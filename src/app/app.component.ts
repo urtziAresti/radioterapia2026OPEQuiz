@@ -10,6 +10,7 @@ import {
   VersionReadyEvent
 } from '@angular/service-worker';
 import { interval } from 'rxjs';
+import { registerAppIcons } from '../assets/ion-icons/icons';
 
 @Component({
   selector: 'app-root',
@@ -55,6 +56,7 @@ export class AppComponent {
     // PWA Updates
     // ==========================
     this.initPwaUpdates();
+    registerAppIcons();
   }
 
   private initPwaUpdates(): void {

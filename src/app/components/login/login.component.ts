@@ -4,7 +4,6 @@ import { FormBuilder, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
-import { addIcons } from 'ionicons';
 import { lockClosedOutline, logInOutline, personAddOutline } from 'ionicons/icons';
 import { LogService } from '../../services/log.service';
 import { IonicModule } from '@ionic/angular';
@@ -12,11 +11,6 @@ import { ToastController } from '@ionic/angular/standalone';
 import { MailService } from '../../services/mail-service';
 import { I18nService } from '../../../assets/i18n/i18n.service';
 
-addIcons({
-  'lock-closed-outline': lockClosedOutline,
-  'log-in-outline': logInOutline,
-  'person-add-outline': personAddOutline
-});
 
 @Component({
   selector: 'app-login',
